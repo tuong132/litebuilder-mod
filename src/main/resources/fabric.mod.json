@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "litebuilder-meteor",
+  "version": "${version}",
+  "name": "LiteBuilder (Meteor addon)",
+  "description": "Tự đặt khối theo bản vẽ Litematica và lấy vật liệu từ rương gần đó.",
+  "authors": ["you"],
+  "icon": "assets/litebuilder/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.litebuilder.addon.LiteBuilderAddon"]
+  },
+  "custom": {
+    "meteor-client:color": "60,180,90",
+    "modmenu": { "parent": { "id": "meteor-client" } }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*",
+    "litematica": "*"
+  }
+}
